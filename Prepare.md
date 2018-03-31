@@ -21,9 +21,10 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 |초음파센서|||
 |IMU|[MPU9250](https://www.invensense.com/products/motion-tracking/9-axis/mpu-9250/)||
 
+
 ### Arudino Mega 2560 Pin Assign
 |Shiled|Pin No.|Func1|Func2|Note|
-|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|
 |HC-05|16|TXD2||Bluetooth|
 ||17|RXD2|||
 |MPU-9250|20|SDA|INT1|9-Axis Sensor|
