@@ -38,17 +38,17 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 ||29|GPIO|||
 |DC-Motor Encoder|18|INT3||N20 90-RPM|
 ||19|INT2|||
-|MG90|22|||Servo - Left Shoulder|
-||24|||Left Arm|
-||26|||Left Finger|
-||28|||Right Shoulder|
-||30|||Right Arm|
-||32|||Right Finger|
-||34|||Neck Tilt|
-||36|||Neck Pan|
+|MG90|22|Soft PWM||Servo - Left Shoulder|
+||24|Soft PWM||Left Arm|
+||26|Soft PWM||Left Finger|
+||28|Soft PWM||Right Shoulder|
+||30|Soft PWM||Right Arm|
+||32|Soft PWM||Right Finger|
+||34|Soft PWM||Neck Tilt|
+||36|Soft PWM||Neck Pan|
 |Buzzer|28|GPIO|||
-|HC-SR04|31||||
-||2|INT4|PWM_OC3B||
+|HC-SR04|31|GPIO||Ultrasnoic Sensor - Trig|
+||2|INT4|PWM_OC3B|Echo|
 |LED|33|GPIO|||
 ||35|GPIO|||
 |Button|37|GPIO|||
