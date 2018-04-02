@@ -27,6 +27,8 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 |:-:|:-:|:-:|:-:|:-:|
 |HC-05|16|TXD2||Bluetooth|
 ||17|RXD2|||
+||37|GPIO||State|
+||39|GPIO||Enable|
 |MPU-9250|20|SDA|INT1|9-Axis Sensor|
 ||21|SCL|INT0||
 ||3|INT5|PWM_OC3C||
