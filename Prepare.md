@@ -30,14 +30,16 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 |MPU-9250|20|SDA|INT1|9-Axis Sensor|
 ||21|SCL|INT0||
 ||3|INT5|PWM_OC3C||
-|L298N|11|PWM_OC1A||DC-Motor Driver|
-||12|PWM_OC2B|||
-||23|GPIO|||
-||25|GPIO|||
-||27|GPIO|||
-||29|GPIO|||
-|DC-Motor Encoder|18|INT3||N20 90-RPM|
-||19|INT2|||
+|L298N|11|PWM_OC1A||DC-Motor Driver - ENA|
+||12|PWM_OC2B||ENB|
+||23|GPIO||IN1|
+||25|GPIO||IN2|
+||27|GPIO||IN3|
+||29|GPIO||IN4|
+|DC-Motor Encoder|18|INT3||N20 90-RPM - Left-A|
+||19|INT2||Right_A|
+||33|GPIO||Left_B|
+||35|GPIO||Right_B|
 |MG90|22|Soft PWM||Servo - Left Shoulder|
 ||24|Soft PWM||Left Arm|
 ||26|Soft PWM||Left Finger|
@@ -55,3 +57,4 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 ||39|GPIO|||
 |RaspberryPi|14|TXD3|||
 ||15|RXD3||||
+|Battery Check|A0|AIN||||
