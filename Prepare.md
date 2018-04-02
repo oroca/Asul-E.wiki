@@ -50,7 +50,8 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 ||32|Soft PWM||Right Finger|
 ||34|Soft PWM||Neck Tilt|
 ||36|Soft PWM||Neck Pan|
-|Buzzer|45|GPIO|||
+|Buzzer|45|GPIO||Pulse|
+||47|GPIO||Eable|
 |HC-SR04|31|GPIO||Ultrasnoic Sensor - Trig|
 ||2|INT4|PWM_OC3B|Echo|
 |LED|33|GPIO|||
