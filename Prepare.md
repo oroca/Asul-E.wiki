@@ -40,8 +40,8 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 ||29|GPIO||IN4|
 |DC-Motor Encoder|18|INT3||N20 90-RPM - Left-A|
 ||19|INT2||Right_A|
-||33|GPIO||Left_B|
-||35|GPIO||Right_B|
+||41|GPIO||Left_B|
+||43|GPIO||Right_B|
 |MG90|22|Soft PWM||Servo - Left Shoulder|
 ||24|Soft PWM||Left Arm|
 ||26|Soft PWM||Left Finger|
