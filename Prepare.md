@@ -60,4 +60,5 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 ||39|GPIO|||
 |RaspberryPi|14|TXD3|||
 ||15|RXD3||||
+||42|GPIO||||
 |Battery Check|A0|AIN||||
