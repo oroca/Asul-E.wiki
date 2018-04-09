@@ -33,7 +33,7 @@ Note의 구매처의 경우, 가장 저렴하게 구매할 수 있는 링크 기
 ||21|SCL|INT0||
 ||3|INT5|PWM_OC3C||
 |L298N|11|PWM_OC1A||DC-Motor Driver - ENA|
-||12|PWM_OC2B||ENB|
+||12|PWM_OC1B||ENB|
 ||23|GPIO||IN1|
 ||25|GPIO||IN2|
 ||27|GPIO||IN3|
